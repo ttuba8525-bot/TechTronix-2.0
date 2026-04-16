@@ -91,7 +91,7 @@ export default function About() {
             
             <div className="space-y-6 font-outfit text-gray-300 text-lg leading-relaxed mb-10 border-l-2 border-neonBlue pl-6">
               <p>
-                TechTronix 2.0 is the premier technical festival hosted by the Department of Artificial Intelligence & Machine Learning at Basaveshwara Engineering College Bagalkote.
+                TechTronix 2.0 is the premier technical festival hosted by the Department of Artificial Intelligence & Machine Learning at Basaveshwar Engineering College Bagalkote.
               </p>
               <p>
                 Organized by the AIML department's association, AIM (Association Of Intelligent Minds), this college-level 2-day extravaganza is designed to push your limits. Engage in data analysis challenges, cyber escape rooms, web design competitions, code prediction battles, strategic auctions, and pitch your startup ideas!

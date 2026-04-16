@@ -52,7 +52,9 @@ export default function Navbar() {
               </a>
             ))}
             <motion.a 
-              href="#register" 
+              href="https://forms.gle/XzcF4f43EeE4oTyu5"
+              target="_blank"
+              rel="noopener noreferrer"  
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="group relative px-6 py-2 uppercase tracking-wider text-sm font-orbitron overflow-hidden"
@@ -97,7 +99,9 @@ export default function Navbar() {
                 </a>
               ))}
               <a 
-                href="#register" 
+                href="https://forms.gle/XzcF4f43EeE4oTyu5"
+                target="_blank"
+                rel="noopener noreferrer" 
                 onClick={() => setIsOpen(false)}
                 className="text-center px-6 py-3 border border-neonBlue text-neonBlue font-orbitron uppercase tracking-wider hover:bg-neonBlue hover:text-black transition-all relative overflow-hidden group"
               >

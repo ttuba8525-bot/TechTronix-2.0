@@ -32,8 +32,8 @@ export default function Footer() {
             <h4 className="font-orbitron text-lg text-white mb-4">Contact</h4>
             <ul className="space-y-3 font-outfit text-gray-400 text-sm">
               <li>
-                <span className="block text-white mb-1">Basaveshwara Engineering College Bagalkote</span>
-                Bagalkote, Karnataka
+                <span className="block text-white mb-1">Basaveshwar Engineering College Bagalkote</span>
+                Karnataka, India
               </li>
             </ul>
           </div>

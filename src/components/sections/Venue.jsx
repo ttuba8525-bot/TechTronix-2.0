@@ -29,7 +29,7 @@ export default function Venue() {
             {/* Neon Glow Border */}
             <div className="absolute inset-0 pointer-events-none z-10 shadow-[inset_0_0_30px_rgba(0,229,200,0.08)]" />
             <iframe
-              title="Basaveshwara Engineering College Bagalkote Map"
+              title="Basaveshwar Engineering College Bagalkote Map"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3846.3345095506707!2d75.68966921484385!3d16.18455028862637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc7f2b93b6e7a6b%3A0x9df5df5c7bc1e2c0!2sBasaveshwar%20Engineering%20College!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
               width="100%"
               height="100%"
@@ -49,10 +49,10 @@ export default function Venue() {
           >
             <div>
               <h3 className="font-orbitron text-2xl font-bold text-white mb-2">
-                Basaveshwara Engineering College Bagalkote
+                Basaveshwar Engineering College Bagalkote
               </h3>
               <p className="text-gray-400 font-outfit">
-                Basaveshwara Engineering College, Vidyagiri, Bagalkote
+                Basaveshwar Engineering College, Vidyagiri, Bagalkote
               </p>
             </div>
 
@@ -60,7 +60,7 @@ export default function Venue() {
               {
                 icon: <MapPin className="w-5 h-5 text-neonBlue" />,
                 label: "Address",
-                value: "Basaveshwara Engineering College, Vidyagiri, Bagalkote"
+                value: "Basaveshwar Engineering College, Vidyagiri, Bagalkote"
               },
               {
                 icon: <Navigation className="w-5 h-5 text-neonPurple" />,
@@ -94,7 +94,7 @@ export default function Venue() {
             ))}
 
             <a
-              href="https://maps.google.com/?q=Basaveshwara+Engineering+College+Bagalkote"
+              href="https://maps.google.com/?q=Basaveshwar+Engineering+College+Bagalkote"
               target="_blank"
               rel="noopener noreferrer"
               className="group relative inline-flex items-center gap-2 px-6 py-3 border border-[#00E5C8] font-orbitron uppercase tracking-wider text-sm overflow-hidden text-[#00E5C8] self-start"

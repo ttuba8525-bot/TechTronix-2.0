@@ -6,7 +6,7 @@ export default function Organizers() {
     {
       icon: <GraduationCap className="w-10 h-10" />,
       title: "Dept. of AI & ML",
-      subtitle: "Basaveshwara Engineering College Bagalkote",
+      subtitle: "Basaveshwar Engineering College Bagalkote",
       desc: "The Department of Artificial Intelligence & Machine Learning empowers students with cutting-edge knowledge in deep learning, computer vision, and intelligent systems.",
       color: "neonBlue",
       badge: "Primary Organizer"
@@ -88,8 +88,8 @@ export default function Organizers() {
           className="mt-16 text-center p-8 bg-cardDark border border-white/10 rounded-2xl max-w-2xl mx-auto"
         >
           <p className="text-gray-400 font-outfit text-sm uppercase tracking-widest mb-2">Proudly Presented by</p>
-          <h3 className="font-orbitron text-xl font-bold text-white">Basaveshwara Engineering College Bagalkote</h3>
-          <p className="text-neonBlue font-outfit mt-1">Bagalkote, Karnataka</p>
+          <h3 className="font-orbitron text-xl font-bold text-white">Basaveshwar Engineering College Bagalkote</h3>
+          <p className="text-neonBlue font-outfit mt-1">Karnataka, India</p>
         </motion.div>
       </div>
     </section>

@@ -129,7 +129,7 @@ export default function Hero() {
           >
             <Radio className="w-3 h-3" />
           </motion.span>
-          April 21 – 22, 2026 &nbsp;·&nbsp; Basaveshwara Engineering College Bagalkote
+          April 21 – 22, 2026 &nbsp;·&nbsp; Basaveshwar Engineering College Bagalkote
         </motion.div>
 
         {/* Main Title — letter-by-letter 3D flip */}
@@ -195,7 +195,9 @@ export default function Hero() {
               className="flex flex-col sm:flex-row gap-4"
             >
               <motion.a
-                href="#register"
+                href="https://forms.gle/XzcF4f43EeE4oTyu5"
+                target="_blank"
+                rel="noopener noreferrer"
                 whileHover={{ scale: 1.04 }}
                 whileTap={{ scale: 0.97 }}
                 className="group relative px-8 py-4 font-orbitron font-bold uppercase tracking-wider text-sm overflow-hidden text-black flex items-center gap-2 justify-center"
@@ -214,7 +216,9 @@ export default function Hero() {
               </motion.a>
 
               <motion.a
-                href="#events"
+                href="https://techtronix-2-0.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
                 whileHover={{ scale: 1.04 }}
                 whileTap={{ scale: 0.97 }}
                 className="group px-8 py-4 font-orbitron font-bold uppercase tracking-wider text-sm flex items-center gap-2 justify-center"
@@ -227,7 +231,7 @@ export default function Hero() {
                 onMouseEnter={e => { e.currentTarget.style.borderColor = '#7C5CFC'; e.currentTarget.style.color = '#fff'; }}
                 onMouseLeave={e => { e.currentTarget.style.borderColor = 'rgba(124,92,252,0.4)'; e.currentTarget.style.color = 'rgba(255,255,255,0.8)'; }}
               >
-                Explore Events
+                View Rule Book
               </motion.a>
             </motion.div>
           )}
