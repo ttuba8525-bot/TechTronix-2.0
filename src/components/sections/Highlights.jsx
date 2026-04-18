@@ -5,21 +5,21 @@ export default function Highlights() {
     {
       day: "Day 1 — April 21",
       events: [
-        { time: "09:00 AM - 10:30 AM", title: "Inauguration Ceremony", type: "Main" },
-        { time: "11:00 AM - 12:00 PM", title: "DataRush — Data Analysis Challenge", type: "Competition" },
+        { time: "12:15 PM - 01:00 PM", title: "Inauguration Ceremony", type: "Main" },
         { time: "01:00 PM - 02:00 PM", title: "Lunch Break", type: "Break" },
-        { time: "02:00 PM - 03:30 PM", title: "BreachHunt — Cyber Escape Challenge", type: "Competition" },
-        { time: "04:00 PM - 06:00 PM", title: "PromptKraft — Web Design Challenge", type: "Competition" }
+        { time: "02:00 PM - 03:00 PM", title: "DataRush — Data Analysis Challenge", type: "Competition" },
+        { time: "03:30 PM - 05:00 PM", title: "BreachHunt — Cyber Escape Challenge", type: "Competition" },
+        { time: "05:00 PM - 07:00 PM", title: "PromptKraft — Web Design Challenge", type: "Competition" }
       ]
     },
     {
       day: "Day 2 — April 22",
       events: [
-        { time: "09:00 AM - 11:00 AM", title: "Output Arena — Code Prediction Challenge", type: "Competition" },
-        { time: "11:30 AM - 01:00 PM", title: "AlgoBid — Strategic Auction Challenge", type: "Competition" },
+        { time: "12:00 PM - 01:00 PM", title: "Output Arena — Code Prediction Challenge", type: "Competition" },
         { time: "01:00 PM - 02:00 PM", title: "Lunch Break", type: "Break" },
-        { time: "02:00 PM - 03:30 PM", title: "The Founder's Stage — Pitch Competition", type: "Main" },
-        { time: "04:00 PM - 06:00 PM", title: "Valedictory Ceremony", type: "Main" }
+        { time: "02:00 PM - 03:30 PM", title: "AlgoBid — Strategic Auction Challenge", type: "Competition" },
+        { time: "05:00 PM - 06:00 PM", title: "The Founder's Stage — Pitch Competition", type: "Main" },
+        { time: "06:00 PM - 07:00 PM", title: "Valedictory Ceremony", type: "Main" }
       ]
     }
   ];

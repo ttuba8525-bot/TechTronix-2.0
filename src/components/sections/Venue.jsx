@@ -70,7 +70,7 @@ export default function Venue() {
               {
                 icon: <Clock className="w-5 h-5 text-neonPink" />,
                 label: "Event Timings",
-                value: "Day 1 & Day 2 — 9:00 AM to 6:00 PM"
+                value: "Day 1 & Day 2 — 12:00 PM to 7:00 PM"
               }
             ].map((item, index) => (
               <motion.div
